@@ -1,0 +1,13 @@
+# Secrets and local data
+.env
+.env.*
+*.key
+*.pem
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+models/
+outputs/
+__pycache__/
