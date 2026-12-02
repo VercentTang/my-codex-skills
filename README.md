@@ -4,7 +4,7 @@
 
 ## 內容
 
-- `inventory/installed-skills.csv`：2026-12-02 本機技能快照，共 251 個。清單不等於技能本體。
+- `inventory/installed-skills.csv`：2026-12-02 本機技能快照，共 252 個。清單不等於技能本體。
 - `skills/skill-catalog-guide/`：專屬技能，協助挑選已安裝技能。
 - `prompts/README.md`：可複製的工作提示範本。
 - `scripts/skills.py`：安裝或更新本倉庫的專屬技能，並檢查本機清單。
@@ -37,3 +37,7 @@ python scripts/skills.py install --platform agents
 ## Instagram 內容技能
 
 已安裝 13 個來自 [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) 的第三方技能：`ig-reel`、`ig-caption`、`ig-carousel`、`ig-story`、`ig-plan`、`ig-profile`、`ig-viral`、`ig-comment`、`ig-reply`、`ig-dm`、`ig-repurpose`、`ig-audit`、`ig-human`。可用於腳本、文案、互動草稿與內容規劃；本倉庫記錄來源，不重新發布技能本體。
+
+## 前端設計技能
+
+`impeccable` 已安裝，用於審查與改善網站、產品介面及設計系統。新增 `taste-skill`（其 SKILL.md 名稱為 `design-taste-frontend`），用於網站視覺方向、版型與瀏覽器畫面檢查。兩者來源記錄在 `sources.md`，本倉庫不重新發布第三方內容。
