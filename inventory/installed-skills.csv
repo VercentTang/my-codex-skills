@@ -87,6 +87,19 @@ hugging-science,scientific-agent-skills-main.zip,recorded-local-archive,8,"Disco
 humanizer,humanizer-main.zip,recorded-local-archive,15,|
 hypogenic,scientific-agent-skills-main.zip,recorded-local-archive,18,"Plans and audits use of ChicagoHAI HypoGeniC/HypoRefine for LLM-assisted hypothesis generation from labeled text datasets. Use for the `hypogenic` package, its task configs, hypothesis banks, or HypoBench datasets—not for manual hypothesis formulation or scientific validation."
 hypothesis-generation,scientific-agent-skills-main.zip,recorded-local-archive,27,"Formulates evidence-bounded scientific questions, candidate hypotheses, rival explanations, causal or associational claims, discriminating predictions, measurements, and preregistration-ready analysis plans. Used when turning observations or preliminary findings into transparent, testable research p"
+ig-audit,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-audit Instagram content workflow
+ig-caption,Jakeschincariol/instagram-agent-skill,verified-github,2,ig-caption Instagram content workflow
+ig-carousel,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-carousel Instagram content workflow
+ig-comment,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-comment Instagram content workflow
+ig-dm,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-dm Instagram content workflow
+ig-human,Jakeschincariol/instagram-agent-skill,verified-github,4,ig-human Instagram content workflow
+ig-plan,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-plan Instagram content workflow
+ig-profile,Jakeschincariol/instagram-agent-skill,verified-github,2,ig-profile Instagram content workflow
+ig-reel,Jakeschincariol/instagram-agent-skill,verified-github,4,ig-reel Instagram content workflow
+ig-reply,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-reply Instagram content workflow
+ig-repurpose,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-repurpose Instagram content workflow
+ig-story,Jakeschincariol/instagram-agent-skill,verified-github,1,ig-story Instagram content workflow
+ig-viral,Jakeschincariol/instagram-agent-skill,verified-github,2,ig-viral Instagram content workflow
 imaging-data-commons,scientific-agent-skills-main.zip,recorded-local-archive,15,"Queries and downloads public cancer imaging data from NCI Imaging Data Commons. Supports IDC collection discovery, DICOM access, radiology (CT, MR, PET) and pathology AI datasets, metadata SQL, visualization, licensing, and citations. Uses public metadata and download routes without authentication; "
 impeccable,impeccable-main.zip,recorded-local-archive,69,"Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev"
 infographics,scientific-agent-skills-main.zip,recorded-local-archive,8,"Creates and reviews infographics with Nano Banana 2 via OpenRouter. Use for statistical summaries, timelines, comparisons, processes, and visual explanations with supplied data or optional Sonar research. Supports ten layouts, eight style presets, reference images, and accessible palette starting po"

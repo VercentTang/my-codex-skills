@@ -4,7 +4,7 @@
 
 ## 內容
 
-- `inventory/installed-skills.csv`：2026-12-02 本機技能快照，共 238 個。清單不等於技能本體。
+- `inventory/installed-skills.csv`：2026-12-02 本機技能快照，共 251 個。清單不等於技能本體。
 - `skills/skill-catalog-guide/`：專屬技能，協助挑選已安裝技能。
 - `prompts/README.md`：可複製的工作提示範本。
 - `scripts/skills.py`：安裝或更新本倉庫的專屬技能，並檢查本機清單。
@@ -33,3 +33,7 @@ python scripts/skills.py install --platform agents
 ## 驗證狀態
 
 2026-12-02 已在 Windows 測試：Python 腳本語法檢查通過，Codex、Claude 與 `.agents` 三個目錄的 `install` 後 `check` 都回報 `current`。這確認檔案複製與比對正常；尚未在 Claude Code 或其他 AI 平台實際叫用技能。
+
+## Instagram 內容技能
+
+已安裝 13 個來自 [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) 的第三方技能：`ig-reel`、`ig-caption`、`ig-carousel`、`ig-story`、`ig-plan`、`ig-profile`、`ig-viral`、`ig-comment`、`ig-reply`、`ig-dm`、`ig-repurpose`、`ig-audit`、`ig-human`。可用於腳本、文案、互動草稿與內容規劃；本倉庫記錄來源，不重新發布技能本體。

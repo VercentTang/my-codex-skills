@@ -12,5 +12,6 @@
 | LTX-Video | https://github.com/Lightricks/LTX-Video |
 | Wan2.2 | https://github.com/Wan-Video/Wan2.2 |
 | AnimateDiff | https://github.com/guoyww/AnimateDiff |
+| Instagram Agent Skills（13 個） | https://github.com/Jakeschincariol/instagram-agent-skill |
 
 完整本機技能清單請參考本機產生的 `skills-catalog-zh.csv`，此倉庫的來源表可持續補充。上表中的 ComfyUI 與影片模型是程式專案，不是 Codex Skill。
